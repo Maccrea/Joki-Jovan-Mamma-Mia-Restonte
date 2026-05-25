@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Checkout | Mamma Mia Ristorante</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Mamma M<span>ia.</span></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="rewards.html">Rewards</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="order.html" class="active">Order</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="split-order-layout">
+            
+            <div class="order-mood-card">
+                <h2>Your Dining Experience</h2>
+                <p style="opacity: 0.7; font-size: 14px; font-weight: 300;">Authentic Italian gastronomy prepared exactly to your preferences.</p>
+                
+                <div class="live-preview-box">
+                    <h3 style="color: var(--surface); font-size: 18px; margin-bottom: 10px;">Note for Guests</h3>
+                    <p style="opacity: 0.8; font-size: 13px; line-height: 1.8;">All ingredients are imported directly from artisan fields in Italy. Freshly baked wood-fired components require precision and care.</p>
+                </div>
+            </div>
+
+            <div class="order-form-panel">
+                <div id="validationSummary" class="error-alert hidden"></div>
+                
+                <form id="mammaMiaInteractiveForm">
+                    
+                    <div class="form-group">
+                        <div class="form-section-title">01. Service Mode</div>
+                        <div class="custom-radio-group">
+                            <input type="radio" id="pickupOpt" name="serviceOption" value="Pick-up">
+                            <label for="pickupOpt" class="custom-radio-label">Pick-up</label>
+                            
+                            <input type="radio" id="deliveryOpt" name="serviceOption" value="Delivery">
+                            <label for="deliveryOpt" class="custom-radio-label">Delivery</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="form-section-title">02. Guest Credentials</div>
+                        <div class="form-grid">
+                            <div>
+                                <label for="guestName">Full Name</label>
+                                <input type="text" id="guestName" class="custom-input" placeholder="Enter full name">
+                            </div>
+                            <div>
+                                <label for="guestPhone">Contact Number</label>
+                                <input type="tel" id="guestPhone" class="custom-input" placeholder="E.g., 0812345678">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="form-section-title">03. Culinary Selection</div>
+                        <div class="form-grid">
+                            <div>
+                                <label for="dishSelect">Main Dish</label>
+                                <select id="dishSelect" class="custom-input">
+                                    <option value="">-- Select Dish --</option>
+                                    <option value="Margherita">Classic Margherita - $15</option>
+                                    <option value="Carbonara">Spaghetti Carbonara - $18</option>
+                                    <option value="Risotto">Black Truffle Risotto - $24</option>
+                                    <option value="Ossobuco">Ossobuco alla Milanese - $38</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="paySelect">Payment Method</label>
+                                <select id="paySelect" class="custom-input">
+                                    <option value="">-- Select Method --</option>
+                                    <option value="Credit Card">Credit Card</option>
+                                    <option value="DANA">DANA E-Wallet</option>
+                                    <option value="blu">blu by BCA Digital</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="form-section-title">04. Custom Refinements</div>
+                        <div class="custom-checkbox-container">
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="addTruffle" name="refinements" value="Extra Truffle">
+                                <label for="addTruffle">Add freshly grated Truffle / Extra Toppings (+$5)</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="addUtensils" name="refinements" value="Premium Utensils">
+                                <label for="addUtensils">Include premium biodegradable eating utensils</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn" style="width: 100%; margin-top: 20px;">Complete Order Process</button>
+                </form>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Mamma Mia Ristorante. The pinnacle of authentic Italian cuisine.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
